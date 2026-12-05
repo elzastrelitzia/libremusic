@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./app/src/main/banner.png" height="400"/>
+  <img src="./app/src/main/banner.png" height="256"/>
   <h1>libremusic</h1>
   <p>Music streaming for everyone</p>
 </div>
@@ -8,20 +8,17 @@
 
 ## Features
 
-- Play almost any song or video from YouTube Music
-- Play music from your device
+- Play almost* any song from YouTube Music
 - Background playback
 - Cache songs for offline playback
 - Search songs, albums, artists, videos, and playlists
 - Discover music by mood or genre
-- Import playlists from YouTube
+- Import public playlists from YouTube & Spotify
 - Fetch, display, and edit lyrics, including synchronized lyrics
-- Manage playlists locally or sync to the cloud
-- Customizable (dynamic theme, Material You)
+- Manage playlists locally or sync to the cloud*
+- Customizable theming
 - Audio normalization
 - Android Auto support
-- Open YouTube/YouTube Music links with Pulse
-- Lightweight APK
 - Linux and Windows: work in progress
 
 ## Installation
