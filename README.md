@@ -1,46 +1,45 @@
 <div align="center">
-    <img src="./app/src/main/banner.png" height="400" style="display: block; margin: 0 auto"/>
-    <h1 style="display: inline;">libremusic</h1>
-    <p style="display: inline;">Music streaming for everyone</p>
+  <img src="./app/src/main/banner.png" height="400"/>
+  <h1>libremusic</h1>
+  <p>Music streaming for everyone</p>
 </div>
 
-[Screenshots are available on the web!](https://libremusic-web.vercel.app/#screenshots)
+[Screenshots](https://libremusic-web.vercel.app/#screenshots)
 
 ## Features
 
-- Play (almost) any song or video from YouTube Music
+- Play almost any song or video from YouTube Music
 - Play music from your device
-- Play songs in the background
-- Cache song for offline playback
-- Search for songs, albums, artists videos and playlists
-- Discover new songs by mood/genre
+- Background playback
+- Cache songs for offline playback
+- Search songs, albums, artists, videos, and playlists
+- Discover music by mood or genre
 - Import playlists from YouTube
-- Fetch, display and edit songs lyrics or synchronized lyrics
-- Manage your playlists locally or synchronize with the cloud
-- Highly customizable (dynamic theme, Material You, ...)
-- Normalize audio for the perfect listening experience
-- Listen from your car using Android Auto
-- Open YouTube/YouTube Music links (`watch`, `playlist`, `channel`, etc.) with Pulse
-- Ridiculously lightweight APK
-- linux and windows still wip
-
-## Security
-
-[![VirusTotal Scan](https://img.shields.io/badge/VirusTotal-Clean-brightgreen?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/098751fc9086e00933343bfeb866509b2c76e168840fa83d784261e4f332e138/detection)
+- Fetch, display, and edit lyrics, including synchronized lyrics
+- Manage playlists locally or sync to the cloud
+- Customizable (dynamic theme, Material You)
+- Audio normalization
+- Android Auto support
+- Open YouTube/YouTube Music links with Pulse
+- Lightweight APK
+- Linux and Windows: work in progress
 
 ## Installation
 
 [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/elzastrelitzia/libremusic/releases/latest)
 
-## Acknowledgments
+## Security
 
-- [**YouTube-Internal-Clients**](https://github.com/zerodytrash/YouTube-Internal-Clients): A Python script that discovers hidden YouTube API clients. Just a research project.
-- [**ionicons**](https://github.com/ionic-team/ionicons): Premium hand-crafted icons built by Ionic, for Ionic apps and web apps everywhere.
-- [**Framer: Shapes 2.0**](https://www.shapes.gallery/): the app's logo uses modified icon made by mo.
-- [**Python for Android**](https://github.com/chaquopy/chaquopy): A tool for running Python code on Android.
+[![VirusTotal Scan](https://img.shields.io/badge/VirusTotal-Clean-brightgreen?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/098751fc9086e00933343bfeb866509b2c76e168840fa83d784261e4f332e138/detection)
+
+## Credits
+
+- [YouTube-Internal-Clients](https://github.com/zerodytrash/YouTube-Internal-Clients): research script discovering hidden YouTube API clients
+- [ionicons](https://github.com/ionic-team/ionicons): various icons
+- [Framer: Shapes 2.0](https://www.shapes.gallery/): base for the app logo
+- [Chaquopy](https://github.com/chaquopy/chaquopy): Python on Android
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp): playback
 
 ## Disclaimer
 
-libremusic is based on [ViTune](https://github.com/bartoostveen/ViTune) and [ViMusic](https://github.com/vfsfitvnm/ViMusic).
-This project and its contents are not affiliated with, funded, authorized, endorsed by, or in any way associated with YouTube, Google LLC or any of its affiliates and subsidiaries.
-Any trademark, service mark, trade name, or other intellectual property rights used in this project are owned by the respective owners.
+libremusic is based on [ViTune](https://github.com/bartoostveen/ViTune) and [ViMusic](https://github.com/vfsfitvnm/ViMusic). This project is not affiliated with, endorsed by, or associated with YouTube, Google LLC, or their affiliates. All trademarks belong to their respective owners.
